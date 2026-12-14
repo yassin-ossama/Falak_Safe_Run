@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>falak_bringup</name><version>0.1.0</version><description>Launch files and YAML parameters</description>
+  <maintainer email="navigation@mindcloud.example">Navigation Subteam</maintainer><license>Apache-2.0</license>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>falak_description</exec_depend>
+  <exec_depend>falak_localization</exec_depend>
+  <exec_depend>falak_teleop</exec_depend>
+  <exec_depend>falak_scoring</exec_depend>
+    <exec_depend>robot_state_publisher</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

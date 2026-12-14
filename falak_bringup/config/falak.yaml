@@ -1,0 +1,26 @@
+# Single parameter file for the whole system. Submit this at the Finals Freeze.
+# The real velocity cap is 0.5 m/s. Keep your own limits below it.
+lidar_imu_localizer:
+  ros__parameters:
+    scan_topic: /scan
+    imu_topic: /imu/data
+    odom_topic: /odom
+    odom_frame: odom
+    base_frame: base_link
+    lidar_x: 0.25
+    lidar_y: 0.0
+    max_range: 8.0
+    min_range: 0.15
+    voxel: 0.05
+    icp_max_dist: 0.4
+    icp_max_iter: 30
+    yaw_alpha: 0.98
+    min_inliers: 30
+
+scoring_node:
+  ros__parameters:
+    velocity_cap: 0.5
+    collision_range: 0.18
+    stage1_goal: [3.0, 0.0]     # PRACTICE values in the start frame; the real layout is hidden
+    stage2_goal: [8.0, 0.0]
+    start_zone_radius: 0.6
